@@ -10,4 +10,4 @@ Go to the Account Information section and note down your Parent Keycode. This wi
 Then go to the API Access section and make a new key.
 Save this information as it will be needed to authenticate and you will not be able to view it again.
 
-Then follow the example to get authenticated.
+[Then follow the example to get authenticated.](https://github.com/christaylorcodes/WebrootUnity/blob/master/Examples/Basic.ps1)
